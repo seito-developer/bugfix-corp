@@ -1,6 +1,10 @@
 <aside class="contact contact-index">
   <div class="contact-inner">
+    <% if (contact.headingLevel === 2) { %>
+    <h2><%= contact.headline %></h2>
+    <% } else { %>
     <h1><%= contact.headline %></h1>
+    <% } %>
     <%- include("../modules/components/_link.html", {
       modifier: "link-contact",
       href: contact.href,

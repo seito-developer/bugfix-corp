@@ -2,6 +2,7 @@ export const common = {
   siteName: "BugFix LLC Webサイト",
   domain: "bug-fix.org",
   title: {
+    about: "会社概要 | BugFix LLC",
     index: "BugFix LLC - テクノロジー ✕ 教育 ✕ Webマーケティング",
     contact: "お問い合わせ | BugFix LLC",
     privacyPolicy: "プライバシーポリシー | BugFix LLC",
@@ -24,6 +25,7 @@ export const common = {
     },
   },
   disc: {
+    about: "合同会社BugFixの会社概要。所在地・事業責任者・事業内容、主な取引先および取引銀行をご紹介します。",
     index:
       "BugFixは登録者12万人のYouTubeチャンネル「セイト先生のWeb/ITエンジニア転職ラボ」の運営や、ゼミ形式のオンライン・AIプログラミングスクール「SiiD」などを運営するテック企業です。",
     contact:

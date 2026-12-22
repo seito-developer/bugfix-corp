@@ -1,0 +1,76 @@
+<%
+const head = { title: common.title.about, disc: common.disc.about, theme: "", path: "/about/" };
+const header = { contact: { href: "/contact/", text: "CONTACT" } };
+const hero = { title: "ABOUT", sub: "会社概要", modifier: "" };
+const contact = { headline: "お問い合わせはこちら", href: "/contact/", text: "CONTACT", headingLevel: 2 };
+const partners = [
+  { name: "富士ソフト株式会社", href: "https://www.fsi.co.jp/" },
+  { name: "株式会社村田製作所", href: "https://www.murata.com/ja-jp" },
+  { name: "株式会社LIG", href: "https://liginc.co.jp/" },
+  { name: "株式会社GIG", href: "https://giginc.co.jp/" },
+  { name: "KREDO JAPAN株式会社", href: "https://kredo.jp/" },
+  { name: "株式会社カカクコム", href: "https://corporate.kakaku.com/" },
+  { name: "株式会社LEC", href: "https://englishosaru-officialsite.co.jp/" },
+  { name: "株式会社日経BP", href: "https://www.nikkeibp.co.jp/" },
+  { name: "株式会社PE-BANK", href: "https://pe-bank.co.jp/" },
+  { name: "株式会社マイベスト", href: "https://my-best.com/company" },
+  { name: "株式会社RUNTEQ", href: "https://www.runteq.co.jp/" },
+  { name: "株式会社情報戦略テクノロジー", href: "https://www.is-tech.co.jp/" },
+  { name: "株式会社CVBoost", href: "https://cvboost.jp/" }
+];
+const banks = [
+  { name: "楽天銀行株式会社", href: "https://www.rakuten-bank.co.jp/" },
+  { name: "株式会社三井住友銀行", href: "https://www.smbc.co.jp/" }
+];
+%>
+<%- include('../modules/meta/_head.html', head) %>
+<%- include('../modules/layout/_header.html', { header: header }) %>
+<%- include('../modules/components/_sub-hero.html', { hero: hero }) %>
+
+<main>
+  <div class="company-overview">
+    <section aria-labelledby="company-info-title">
+      <h2 id="company-info-title">会社情報</h2>
+      <dl class="company-overview-details">
+        <div><dt>会社名</dt><dd>合同会社BugFix</dd></div>
+        <div><dt>所在地</dt><dd>〒156-0045<br>東京都世田谷区桜上水4丁目9−11 wdsビル303</dd></div>
+        <div><dt>事業責任者</dt><dd>堀口誠人</dd></div>
+        <div>
+          <dt>事業内容</dt>
+          <dd>
+            <ul>
+              <li>Web・アプリケーション開発</li>
+              <li>技術顧問・採用・研修支援</li>
+              <li>Webマーケティング</li>
+              <li>プログラミング教育</li>
+            </ul>
+          </dd>
+        </div>
+        <div><dt>お問い合わせ</dt><dd><a href="/contact/">お問い合わせフォーム</a></dd></div>
+      </dl>
+    </section>
+
+    <section aria-labelledby="company-partners-title">
+      <h2 id="company-partners-title">主な取引先</h2>
+      <p class="company-overview-note">過去のお取引先を含みます。敬称略・順不同。</p>
+      <ul class="company-overview-links">
+        <% partners.forEach(function(partner) { %>
+        <li><a href="<%= partner.href %>"><%= partner.name %></a></li>
+        <% }); %>
+      </ul>
+    </section>
+
+    <section aria-labelledby="company-banks-title">
+      <h2 id="company-banks-title">取引銀行</h2>
+      <ul class="company-overview-links">
+        <% banks.forEach(function(bank) { %>
+        <li><a href="<%= bank.href %>"><%= bank.name %></a></li>
+        <% }); %>
+      </ul>
+    </section>
+  </div>
+  <%- include('../modules/components/_contact.html', { contact: contact }) %>
+</main>
+
+<%- include('../modules/layout/_footer.html', { modifier: "footer-has-contact" }) %>
+<%- include('../modules/meta/_foot.html') %>

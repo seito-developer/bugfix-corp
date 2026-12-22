@@ -12,11 +12,11 @@
     background: #fff;
     padding: fn.vw(52px) 0;
     border-radius: fn.vw(8px);
-    > h1 {
+    > h1, > h2 {
       color: var(--color-main);
       font-size: fn.fs(32px);
       font-weight: bold;
-      margin-bottom: fn.vw(37px);
+      margin: 0 0 fn.vw(37px);
     }
   }
 
@@ -31,7 +31,7 @@
       border-radius: fn.vw(16px);
       padding-right: fn.vw(80px);
       padding-left: fn.vw(80px);
-      > h1 {
+      > h1, > h2 {
         font-size: fn.fs(24px);
       }
     }

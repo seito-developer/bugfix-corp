@@ -4,7 +4,7 @@
 
 .nav {
   position: fixed;
-  width: fn.vw(660px);
+  width: fn.vw(600px);
   z-index: cn.$z-index-max;
   right: fn.vw(80px);
   background: #fff;
@@ -14,10 +14,12 @@
   .nav-container {
     width: 100%;
     display: flex;
+    align-items: center;
     justify-content: space-between;
+    gap: fn.vw(20px);
   }
   .nav-contact {
-    width: 54.2%;
+    flex: 0 0 auto;
     line-height: 1;
     text-align: right;
     display: flex;
@@ -25,11 +27,12 @@
     gap: fn.vw(10px);
   }
   .nav-list {
-    width: 50%;
+    flex: 1 1 auto;
     align-content: center;
     align-items: center;
     display: flex;
-    justify-content: space-between;
+    justify-content: space-around;
+    gap: fn.vw(12px);
   }
   .nav-item {
     position: relative;
@@ -39,7 +42,8 @@
   }
   .nav-link,
   .nav-children-link {
-    padding: fn.vh(10px) fn.vh(20px);
+    white-space: nowrap;
+    padding: fn.vh(10px) fn.vw(12px);
     text-decoration: none;
     color: #21264a;
     display: inline-block;
@@ -120,6 +124,7 @@
     .nav-container {
       display: flex;
       flex-direction: column;
+      gap: 0;
     }
     .nav-contact {
       width: 100%;
@@ -131,8 +136,10 @@
       transition: opacity .15s .2s, transform .15s .2s;
     }
     .nav-list {
+      flex: none;
       width: 100%;
       flex-direction: column;
+      gap: 0;
     }
     .nav-item {
       width: 100%;
@@ -190,7 +197,7 @@
   }
 
   @media screen and (min-width: cn.$bp-sm) and (max-width: cn.$bp-lg) {
-    width: fn.vw(700px);
+    width: max(400px, fn.vw(620px));
     .nav-link {
       font-size: fn.fs(14px);
     }
